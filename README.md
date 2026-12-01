@@ -1,8 +1,11 @@
 # Standup Alibi Sprint
 
+[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/sensuals/standup-alibi-sprint-01/rank.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/sensuals/standup-alibi-sprint-01/reward.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
-![make.fun](https://img.shields.io/badge/make.fun-Standup%20Alibi%20Sprint-purple)
 
 Entry for the make.fun competition [Standup Alibi Sprint](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101): one sentence, the funniest excuse for missing the morning standup meeting.
 
