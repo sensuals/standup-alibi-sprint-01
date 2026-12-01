@@ -2,7 +2,7 @@ import os
 
 ENTRY = (
     "I missed standup because the team finished in seven minutes on a streak of "
-    "\"same as yesterday,\" and I arrived at minute eight with the week's first actual update."
+    "\"same as yesterday,\" and I arrived at minute eight carrying the week's first actual blocker."
 )
 
 
