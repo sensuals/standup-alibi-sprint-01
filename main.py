@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "I missed standup because the team finished in seven minutes on a streak of "
-    "\"same as yesterday,\" and I arrived at minute eight carrying the week's first actual blocker."
+    "I missed standup because the turnstile waved my bag through at 8:59, kept me, "
+    "and my bag gave my update for the first ten minutes."
 )
 
 
